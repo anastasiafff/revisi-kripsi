@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    // opsi compiler TypeScript
+    "target": "ES2017", // target output JavaScript
+    "lib": ["dom", "dom.iterable", "esnext"], // library ambient yang disertakan
+    "allowJs": true, // izinkan file JavaScript diproses
+    "skipLibCheck": true, // lewati pemeriksaan tipe di file deklarasi library
+    "strict": false, // matikan strict mode TypeScript
+    "noEmit": true, // tidak menghasilkan file output dari kompilasi
+    "esModuleInterop": true, // kompatibilitas impor ES module
+    "module": "esnext", // format modul output
+    "moduleResolution": "bundler", // cara resolusi modul
+    "resolveJsonModule": true, // izinkan impor file JSON
+    "isolatedModules": true, // pastikan setiap file dapat dikompilasi secara terpisah
+    "jsx": "react-jsx", // gunakan JSX transform React terbaru
+    "incremental": true, // aktifkan kompilasi inkremental untuk build lebih cepat
+    "plugins": [
+      // plugin TypeScript yang digunakan
+      {
+        "name": "next" // plugin Next.js
+      }
+    ],
+    "paths": {
+      // alias path untuk impor internal
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    // file dan folder yang disertakan oleh compiler
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"] // folder yang dikecualikan dari kompilasi
+}
